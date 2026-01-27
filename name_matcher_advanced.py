@@ -183,13 +183,13 @@ class OptimizedNameMatcher:
             pl.col(f'{name1_col}_reversed')
             .str.strip_chars()
             .str.to_lowercase()
-            .str.replace_all(r'\s+', ' ')
+            .str.replace_all(r'\s+', '')
             .alias(f'{name1_col}_std'),
             
             pl.col(f'{name2_col}_reversed')
             .str.strip_chars()
             .str.to_lowercase()
-            .str.replace_all(r'\s+', ' ')
+            .str.replace_all(r'\s+', '')
             .alias(f'{name2_col}_std')
         ])
         
